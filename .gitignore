@@ -1,4 +1,14 @@
-app/node_modules/
-app/public/build/
+node_modules
+/.svelte-kit
+/build
+/test-results
+/playwright-report
+.DS_Store
+.env
+.env.*
+!.env.example
+vite.config.ts.timestamp-*
 
-app/.DS_Store
+# Places other than the demo never go into this public repository (README: "Adding a place")
+/properties/*
+!/properties/pod-lipami

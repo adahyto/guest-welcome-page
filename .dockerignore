@@ -1,0 +1,14 @@
+node_modules
+build
+.svelte-kit
+.git
+.github
+.env
+.env.*
+Dockerfile
+.dockerignore
+*.md
+docs
+tests
+test-results
+playwright-report
