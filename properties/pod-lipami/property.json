@@ -1,0 +1,198 @@
+{
+	"name": "Pensjonat Pod Lipami",
+	"demo": true,
+	"defaultLang": "pl",
+	"timeZone": "Europe/Warsaw",
+	"accent": "#3f6e4a",
+	"phone": "+48 000 000 000",
+	"email": "recepcja@pod-lipami.example",
+	"bookingUrl": "https://demo.rezerwi.pl/pod-lipami",
+	"photoAlt": {
+		"pl": "Drewniany dom z ogrodem",
+		"en": "A wooden house with a garden",
+		"de": "Ein Holzhaus mit Garten"
+	},
+	"checkOut": "11:00",
+	"wifi": {
+		"network": "PodLipami-Goscie",
+		"sample": "lipowy-miod-58"
+	},
+	"day": [
+		{
+			"from": "8:00",
+			"to": "10:00",
+			"title": {
+				"pl": "Śniadanie",
+				"en": "Breakfast",
+				"de": "Frühstück"
+			},
+			"text": {
+				"pl": "Na werandzie, 35 zł za osobę",
+				"en": "On the veranda, PLN 35 per person",
+				"de": "Auf der Veranda, 35 PLN pro Person"
+			}
+		},
+		{
+			"to": "11:00",
+			"title": {
+				"pl": "Wymeldowanie",
+				"en": "Check-out",
+				"de": "Abreise"
+			},
+			"text": {
+				"pl": "Klucz zostaw w drzwiach pokoju",
+				"en": "Leave the key in the door of your room",
+				"de": "Den Schlüssel bitte in der Zimmertür lassen"
+			}
+		},
+		{
+			"from": "14:00",
+			"to": "21:00",
+			"title": {
+				"pl": "Zameldowanie",
+				"en": "Check-in",
+				"de": "Anreise"
+			},
+			"text": {
+				"pl": "Będziesz później? Zadzwoń",
+				"en": "Arriving later? Give us a call",
+				"de": "Kommen Sie später? Rufen Sie uns an"
+			}
+		},
+		{
+			"from": "22:00",
+			"to": "7:00",
+			"title": {
+				"pl": "Cisza nocna",
+				"en": "Quiet hours",
+				"de": "Nachtruhe"
+			},
+			"text": {
+				"pl": "Także w ogrodzie",
+				"en": "In the garden too",
+				"de": "Auch im Garten"
+			}
+		}
+	],
+	"house": [
+		{
+			"icon": "car",
+			"title": {
+				"pl": "Parking",
+				"en": "Parking",
+				"de": "Parkplatz"
+			},
+			"text": {
+				"pl": "Na podwórzu, bez opłat.",
+				"en": "In the yard, free of charge.",
+				"de": "Im Hof, kostenlos."
+			}
+		},
+		{
+			"icon": "bike",
+			"title": {
+				"pl": "Rowery",
+				"en": "Bikes",
+				"de": "Fahrräder"
+			},
+			"text": {
+				"pl": "Stoją w szopie, bez opłat. Klucz do zapięcia dostaniesz od nas.",
+				"en": "In the shed, free of charge. We will give you the key to the lock.",
+				"de": "Im Schuppen, kostenlos. Den Schlüssel zum Schloss bekommen Sie von uns."
+			}
+		},
+		{
+			"icon": "fire",
+			"title": {
+				"pl": "Ognisko",
+				"en": "Bonfire",
+				"de": "Lagerfeuer"
+			},
+			"text": {
+				"pl": "Wieczorem pod lipami. Drewno jest przy szopie, a rozpalić pomożemy.",
+				"en": "In the evening under the lindens. The wood is by the shed, and we will help you light it.",
+				"de": "Abends unter den Linden. Holz liegt am Schuppen, beim Anzünden helfen wir."
+			}
+		},
+		{
+			"icon": "pets",
+			"title": {
+				"pl": "Zwierzęta",
+				"en": "Pets",
+				"de": "Haustiere"
+			},
+			"text": {
+				"pl": "Po wcześniejszym uzgodnieniu.",
+				"en": "By prior arrangement.",
+				"de": "Nach vorheriger Absprache."
+			}
+		},
+		{
+			"icon": "smoking",
+			"title": {
+				"pl": "Palenie",
+				"en": "Smoking",
+				"de": "Rauchen"
+			},
+			"text": {
+				"pl": "Tylko na zewnątrz.",
+				"en": "Outside only.",
+				"de": "Nur draußen."
+			}
+		}
+	],
+	"nearby": [
+		{
+			"title": {
+				"pl": "Rynek",
+				"en": "The market square",
+				"de": "Marktplatz"
+			},
+			"text": {
+				"pl": "Dziesięć minut spacerem",
+				"en": "A ten-minute walk",
+				"de": "Zehn Gehminuten"
+			},
+			"map": "Rynek, Kazimierz Dolny"
+		},
+		{
+			"title": {
+				"pl": "Góra Trzech Krzyży",
+				"en": "Three Crosses Hill",
+				"de": "Berg der Drei Kreuze"
+			},
+			"text": {
+				"pl": "Widok na miasteczko i Wisłę",
+				"en": "A view of the town and the Vistula",
+				"de": "Blick auf die Stadt und die Weichsel"
+			},
+			"map": "Góra Trzech Krzyży, Kazimierz Dolny"
+		},
+		{
+			"title": {
+				"pl": "Zamek i baszta",
+				"en": "The castle and the tower",
+				"de": "Burg und Turm"
+			},
+			"text": {
+				"pl": "Ruiny nad rynkiem",
+				"en": "Ruins above the market square",
+				"de": "Ruinen über dem Marktplatz"
+			},
+			"map": "Zamek w Kazimierzu Dolnym"
+		},
+		{
+			"title": {
+				"pl": "Korzeniowy Dół",
+				"en": "Korzeniowy Dół",
+				"de": "Korzeniowy Dół"
+			},
+			"text": {
+				"pl": "Wąwóz wśród korzeni drzew",
+				"en": "A gorge among tree roots",
+				"de": "Eine Schlucht zwischen Baumwurzeln"
+			},
+			"map": "Wąwóz Korzeniowy Dół, Kazimierz Dolny"
+		}
+	]
+}
