@@ -4,6 +4,9 @@ A page for guests of small places to stay: guest houses, cottages, farm stays. A
 The first joins the Wi-Fi, the second opens this page with the hours, the house rules, places nearby and the host's
 phone number. No app, no account, no router with a captive portal.
 
+**[Live demo](https://gosc.rezerwi.pl/pod-lipami)** of a made-up guest house, and
+[the card for its rooms](https://gosc.rezerwi.pl/pod-lipami/karta).
+
 <p>
 	<img src="docs/phone.png" alt="The page for guests on a phone: a photo of the house, contact buttons, the hours of the day" width="260">
 	<img src="docs/card.png" alt="The A5 card for the room with two QR codes" width="370">
